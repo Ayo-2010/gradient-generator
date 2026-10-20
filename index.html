@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradient Studio — CSS Gradient Workbench</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Gradient Studio</span>
+      </div>
+      <p class="masthead-note">CSS only · no images · no build</p>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">01 — Colour, composed</p>
+      <div class="intro-grid">
+        <h1>Gradient<br>workbench.</h1>
+        <p class="lede">Mix two to four stops, choose a direction, then take the CSS with you. Every preview here is pure code.</p>
+      </div>
+    </section>
+
+    <main class="layout">
+      <section class="stage" aria-label="Gradient preview">
+        <div id="preview" class="preview" data-tone="light">
+          <div class="preview-top">
+            <span class="chip">Live preview</span>
+            <span class="chip" id="previewMeta">Linear · 135°</span>
+          </div>
+          <div class="preview-copy">
+            <p class="sample-kicker">Your next background</p>
+            <h2 id="sample">Make it glow.</h2>
+            <p class="sample-sub">A finished gradient, built stop by stop, ready to paste anywhere.</p>
+          </div>
+        </div>
+
+        <div class="output">
+          <label class="label" for="cssOutput">Generated CSS</label>
+          <textarea id="cssOutput" rows="3" readonly spellcheck="false"></textarea>
+          <div class="output-actions">
+            <button id="copyBtn" class="primary" type="button">Copy CSS</button>
+            <button id="randomBtn" class="secondary" type="button">Randomise <kbd>R</kbd></button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="controls" aria-label="Gradient controls">
+        <div class="controls-head">
+          <h2>Build it</h2>
+          <span class="step">02</span>
+        </div>
+
+        <div class="group">
+          <span class="label" id="modeLabel">Mode</span>
+          <div id="mode" class="segmented" role="group" aria-labelledby="modeLabel">
+            <button type="button" data-mode="linear" class="active">Linear</button>
+            <button type="button" data-mode="radial">Radial</button>
+          </div>
+        </div>
+
+        <div class="group" id="angleRow">
+          <div class="group-head">
+            <label class="label" for="angle">Angle</label>
+            <output class="value" id="angleValue" for="angle">135°</output>
+          </div>
+          <input type="range" id="angle" min="0" max="360" step="1" value="135">
+        </div>
+
+        <div class="group">
+          <div class="group-head">
+            <span class="label">Colour stops</span>
+            <span class="value" id="stopCount">2 / 4</span>
+          </div>
+          <div id="stops" class="stops"></div>
+          <button id="addStop" class="add-stop" type="button">+ Add stop</button>
+        </div>
+
+        <p class="hint">Press <kbd>R</kbd> to randomise. Each stop's swatch opens your colour picker.</p>
+      </aside>
+    </main>
+
+    <section class="presets-section">
+      <div class="section-head">
+        <h2>Starting points</h2>
+        <span>Six presets, one click</span>
+      </div>
+      <div id="presets" class="presets"></div>
+    </section>
+
+    <footer class="footer">
+      <span>Gradient Studio</span>
+      <span>CSS gradients, generated locally.</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
