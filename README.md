@@ -2,6 +2,14 @@
 
 A gallery-clean builder for linear and radial CSS gradients with live code output.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Linear and radial gradient modes
